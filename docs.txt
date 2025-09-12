@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Hello from B and A
+=======
+Hello from A
+>>>>>>> A
